@@ -32,9 +32,33 @@
 
 `HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
+### [نبض — Nabd](https://github.com/shekoom484-bit/nabd-chat)
+
+صندوق دعم لحظي بـ Socket.IO: غرف لكل محادثة، ورقم تسلسلي لكل رسالة، وack للإرسال، وإعادة تشغيل كل اللي فات بعد انقطاع الاتصال، ومؤشر كتابة، واستلام ذري للمحادثة بين موظفين، وصلاحيات لكل محادثة. تسعة اختبارات على سيرفر حقيقي.
+
+`Node.js` · `Express` · `Socket.IO` · `SQLite` · `WebSocket`
+
+### [تسليم — Tasleem](https://github.com/shekoom484-bit/tasleem-webhooks)
+
+خدمة إرسال webhooks بطابور دائم: استحواذ ذري على الصفوف، ترتيب لكل وجهة، إعادة محاولة بـ backoff مضاعف مع jitter، طابور أموات وإعادة محاولة منه، وتوقيع HMAC لكل طلب. عشرة اختبارات بمستقبل HTTP حقيقي.
+
+`Node.js` · `Express` · `SQLite` · `Queues` · `HMAC`
+
+### [قصر — Qasr](https://github.com/shekoom484-bit/qasr-links)
+
+خدمة روابط قصيرة مع تحليلات: تحويل 302 مع `no-store` حتى تُحسب كل نقرة، وكاش LRU مع إبطال، وفصل زيارات البوتات عن البشر، وحد معدل، وفحص حياة وجهوزية. صورة Docker متعددة المراحل تعمل بمستخدم غير جذر، وثمانية اختبارات.
+
+`Node.js` · `Express` · `Docker` · `SQLite` · `OpenAPI`
+
+### [ميقات — Miqat](https://github.com/shekoom484-bit/miqat) · [عرض مباشر](https://shekoom484-bit.github.io/miqat/)
+
+مواقيت الصلاة والتاريخ الهجري، بـ TypeScript وReact على واجهة برمجية عامة حقيقية. عميل مكتوب بأنواع مع فحص الردود بـ Zod، وإعادة محاولة واحدة، والصلاة القادمة محسوبة بتوقيت المدينة لا بتوقيت الزائر. ستة عشر اختباراً، ومنشور على GitHub Pages.
+
+`TypeScript` · `React` · `Vite` · `Zod` · `GitHub Pages`
+
 ## الأدوات
 
-`PHP` · `Laravel` · `MySQL` · `SQLite` · `Node.js` · `Express` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
+`PHP` · `Laravel` · `MySQL` · `SQLite` · `Node.js` · `Express` · `TypeScript` · `React` · `Socket.IO` · `Docker` · `GitHub Actions` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
 
 أعمل على فرص تطوير ويب في مصر والخليج.
 
