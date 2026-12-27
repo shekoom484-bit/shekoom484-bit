@@ -1,10 +1,16 @@
-# Obaida
+<div dir="rtl">
+
+# عبيدة
 
 مطوّر ويب في مصر، أعمل بـ PHP وLaravel وNode.js. أبني التطبيق كاملاً: قاعدة البيانات، والـ API، والواجهة التي يستخدمها الناس.
 
-Web developer based in Egypt, working with PHP, Laravel and Node.js. I build the whole thing: data model, API, and the interface on top.
+</div>
+
+**Web developer based in Egypt, working with PHP, Laravel and Node.js. I build the whole thing: data model, API, and the interface on top.**
 
 ---
+
+<div dir="rtl">
 
 ## أعمالي
 
@@ -26,12 +32,10 @@ Web developer based in Egypt, working with PHP, Laravel and Node.js. I build the
 
 `HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
----
-
 ## الأدوات
 
 `PHP` · `Laravel` · `MySQL` · `SQLite` · `Node.js` · `Express` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
 
----
-
 أعمل على فرص تطوير ويب في مصر والخليج.
+
+</div>
