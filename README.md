@@ -62,17 +62,23 @@
 
 `TypeScript` · `ZATCA` · `QR` · `TLV` · `Node.js` · `GitHub Pages`
 
+<code dir="ltr">npm i @shehab3456/zatca-qr</code>
+
 ### [تفقيط — tafqeet](https://github.com/shekoom484-bit/tafqeet) · [عرض مباشر](https://shekoom484-bit.github.io/tafqeet/)
 
 تفقيط المبالغ لكلمات عربية صحيحة للفواتير: «فقط ألف ومئتان وخمسون جنيهاً وخمسة وسبعون قرشاً لا غير». القواعد اللي بتتغلط فيها أغلب التطبيقات: المعدود بيتبع آخر جزء من العدد (١١٥ ← ريالاً، ١٠٠ ← ريال)، والمثنى بيتحول قبل المعدود (ألفا ريال)، وجنس الكلمة (هللة واحدة). خمس عملات، بدون أي اعتماديات، ٣١ اختباراً.
 
 `TypeScript` · `Arabic` · `Invoices` · `Node.js` · `GitHub Pages`
 
+<code dir="ltr">npm i @shehab3456/tafqeet</code>
+
 ### [تنظيف النص العربي — arabic-text-toolkit](https://github.com/shekoom484-bit/arabic-text-toolkit) · [عرض مباشر](https://shekoom484-bit.github.io/arabic-text-toolkit/)
 
 توحيد النص العربي عشان البحث يشتغل: إزالة التشكيل والتطويل، توحيد الهمزات والياء والتاء المربوطة، تحويل الأرقام الهندية والفارسية، slug عربي، وتقطيع وإزالة كلمات الوقف. «الأسئلة» و«اسئله» و«الاسئلة» بيرجعوا مفتاح واحد. بدون أي اعتماديات، ١٧ اختباراً.
 
 `TypeScript` · `Arabic` · `NLP` · `Search` · `Node.js` · `GitHub Pages`
+
+<code dir="ltr">npm i arabic-text-toolkit</code>
 
 ## الأدوات
 
