@@ -68,6 +68,12 @@
 
 `TypeScript` · `Arabic` · `Invoices` · `Node.js` · `GitHub Pages`
 
+### [تنظيف النص العربي — arabic-text-toolkit](https://github.com/shekoom484-bit/arabic-text-toolkit) · [عرض مباشر](https://shekoom484-bit.github.io/arabic-text-toolkit/)
+
+توحيد النص العربي عشان البحث يشتغل: إزالة التشكيل والتطويل، توحيد الهمزات والياء والتاء المربوطة، تحويل الأرقام الهندية والفارسية، slug عربي، وتقطيع وإزالة كلمات الوقف. «الأسئلة» و«اسئله» و«الاسئلة» بيرجعوا مفتاح واحد. بدون أي اعتماديات، ١٧ اختباراً.
+
+`TypeScript` · `Arabic` · `NLP` · `Search` · `Node.js` · `GitHub Pages`
+
 ## الأدوات
 
 `PHP` · `Laravel` · `TypeScript` · `Node.js` · `MySQL` · `SQLite` · `Node.js` · `Express` · `TypeScript` · `React` · `Socket.IO` · `Docker` · `GitHub Actions` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
