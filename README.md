@@ -56,9 +56,21 @@
 
 `TypeScript` · `React` · `Vite` · `Zod` · `GitHub Pages`
 
+### [رمز QR لفاتورة ZATCA — zatca-qr](https://github.com/shekoom484-bit/zatca-qr) · [عرض مباشر](https://shekoom484-bit.github.io/zatca-qr/)
+
+مكتبة TypeScript وأداة في المتصفح لرمز QR اللي بتطلبه هيئة الزكاة والضريبة (فاتورة) على الفاتورة الإلكترونية: خمسة حقول بصيغة TLV ثم Base64. بتحسب الطول بالبايتات مش بالحروف — وده اللي بيكسر أسماء البائعين بالعربي — وبتطابق مثال ZATCA الرسمي بايت ببايت، وبتتحقق من الرقم الضريبي والوقت والمبالغ، وبتقرأ رمز فاتورة موجود. ١٥ اختباراً.
+
+`TypeScript` · `ZATCA` · `QR` · `TLV` · `Node.js` · `GitHub Pages`
+
+### [تفقيط — tafqeet](https://github.com/shekoom484-bit/tafqeet) · [عرض مباشر](https://shekoom484-bit.github.io/tafqeet/)
+
+تفقيط المبالغ لكلمات عربية صحيحة للفواتير: «فقط ألف ومئتان وخمسون جنيهاً وخمسة وسبعون قرشاً لا غير». القواعد اللي بتتغلط فيها أغلب التطبيقات: المعدود بيتبع آخر جزء من العدد (١١٥ ← ريالاً، ١٠٠ ← ريال)، والمثنى بيتحول قبل المعدود (ألفا ريال)، وجنس الكلمة (هللة واحدة). خمس عملات، بدون أي اعتماديات، ٣١ اختباراً.
+
+`TypeScript` · `Arabic` · `Invoices` · `Node.js` · `GitHub Pages`
+
 ## الأدوات
 
-`PHP` · `Laravel` · `MySQL` · `SQLite` · `Node.js` · `Express` · `TypeScript` · `React` · `Socket.IO` · `Docker` · `GitHub Actions` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
+`PHP` · `Laravel` · `TypeScript` · `Node.js` · `MySQL` · `SQLite` · `Node.js` · `Express` · `TypeScript` · `React` · `Socket.IO` · `Docker` · `GitHub Actions` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
 
 أعمل على فرص تطوير ويب في مصر والخليج.
 
