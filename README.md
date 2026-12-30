@@ -80,6 +80,38 @@
 
 <code dir="ltr">npm i arabic-text-toolkit</code>
 
+### [التقويم الهجري — hijri-umalqura](https://github.com/shekoom484-bit/hijri-umalqura) · [عرض مباشر](https://shekoom484-bit.github.io/hijri-umalqura/)
+
+تحويل التاريخ الهجري بتقويم أم القرى في الاتجاهين، بنفس بيانات ICU اللي جوه Node والمتصفحات مش بحساب تقريبي. طول الشهر (٢٩ أو ٣٠) مقروء من بيانات التقويم، وأسماء الشهور العربية كاملة، والأرقام عربية أو لاتينية، والمنطقة الزمنية جزء من التحويل. عشرة اختبارات، ومقارنة بين ICU في Node وICU في Chrome على ١٢٠ تاريخاً بصفر اختلاف.
+
+`TypeScript` · `Umm al-Qura` · `ICU` · `Dates` · `Node.js` · `GitHub Pages`
+
+<code dir="ltr">npm i hijri-umalqura</code>
+
+### [هوية وإقامة — saudi-id](https://github.com/shekoom484-bit/saudi-id) · [عرض مباشر](https://shekoom484-bit.github.io/saudi-id/)
+
+التحقق من رقم الهوية الوطنية والإقامة السعودية: الطول، والبداية (١ مواطن، ٢ مقيم)، وخانة التحقق بـLuhn mod 10، والنوع، وتاريخ الميلاد الهجري اللي جوه الرقم. أسباب رفض عربية واضحة بدل `false` صامت، وبيتقبل الأرقام العربية الهندية. سبعة اختبارات، ومقارنة مع مكتبة مستقلة على ٥٠٠ رقم بصفر اختلاف.
+
+`TypeScript` · `Saudi Arabia` · `Validation` · `Luhn` · `Node.js` · `GitHub Pages`
+
+<code dir="ltr">npm i saudi-id</code>
+
+### [الرقم القومي المصري — egypt-national-id](https://github.com/shekoom484-bit/egypt-national-id) · [عرض مباشر](https://shekoom484-bit.github.io/egypt-national-id/)
+
+قراءة الرقم القومي المصري (١٤ رقماً) وتحقّقه: تاريخ الميلاد والعمر والنوع ومحافظة الميلاد من كودها، بأسباب رفض عربية لكل حقل. بيتحقق إن التاريخ موجود فعلاً ومش في المستقبل وإن كود المحافظة معروف. خانة التحقق بتتعرض من غير ما تتحكم في الحكم، لأن مفيش خوارزمية رسمية منشورة والتطبيقات المجتمعية بتتناقض — والحد ده مكتوب في المكتبة مش مخفي. ١٣ اختباراً، ومقارنة مع مكتبة مستقلة على ٢٠٠٠ رقم بصفر اختلاف.
+
+`TypeScript` · `Egypt` · `Validation` · `Arabic` · `Node.js` · `GitHub Pages`
+
+<code dir="ltr">npm i egypt-national-id</code>
+
+### [آيبان سعودي — saudi-iban](https://github.com/shekoom484-bit/saudi-iban) · [عرض مباشر](https://shekoom484-bit.github.io/saudi-iban/)
+
+التحقق من الآيبان السعودي (٢٤ خانة) بحساب mod-97 المعياري، وتفكيك أرقام التحقق ورمز البنك ورقم الحساب، وبناء آيبان من رقم الحساب، وتقنيع الآيبان للعرض. بيكشف أي رقم مقلوب أو تبديل بين رقمين. عشرة اختبارات، ومقارنة مع مكتبة آيبان مستقلة على ٥٠٠ آيبان بصفر اختلاف.
+
+`TypeScript` · `IBAN` · `mod-97` · `Banking` · `Node.js` · `GitHub Pages`
+
+<code dir="ltr">npm i saudi-iban</code>
+
 ## الأدوات
 
 `PHP` · `Laravel` · `TypeScript` · `Node.js` · `MySQL` · `SQLite` · `Node.js` · `Express` · `TypeScript` · `React` · `Socket.IO` · `Docker` · `GitHub Actions` · `JavaScript` · `HTML` · `CSS` · `Git` · `REST APIs` · `PHPUnit`
